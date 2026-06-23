@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { en } from "./content/en";
 import { es } from "./content/es";
 import Header from "./components/Header";
@@ -42,6 +43,7 @@ export default function App() {
         <RecordsSection content={content} />
       </main>
       <Footer content={content} />
+      <Analytics />
     </div>
   );
 }
