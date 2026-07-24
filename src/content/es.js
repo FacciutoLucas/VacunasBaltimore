@@ -190,5 +190,5 @@ export const es = {
   recordsPhoneTel: "+14105453048",
 
   footer: "VacunasBaltimore es un recurso comunitario independiente. No estamos afiliados con el Departamento de Salud de Baltimore, el East Baltimore Medical Center, el Departamento de Salud del Condado de Baltimore, el Centro Esperanza ni el Departamento de Salud de Maryland. Todos los teléfonos y enlaces van directamente a esas organizaciones.",
-  lastVerified: "Información verificada por última vez: abril 2026",
+  lastVerified: "Información verificada por última vez: julio 2026",
 };

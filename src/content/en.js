@@ -190,5 +190,5 @@ export const en = {
   recordsPhoneTel: "+14105453048",
 
   footer: "VacunasBaltimore is an independent community resource. We are not affiliated with the Baltimore City Health Department, East Baltimore Medical Center, the Baltimore County Health Department, the Esperanza Center, or the Maryland Department of Health. All phone numbers and links go directly to those organizations.",
-  lastVerified: "Information last verified: April 2026",
+  lastVerified: "Information last verified: July 2026",
 };
